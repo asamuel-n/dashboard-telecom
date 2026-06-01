@@ -1,0 +1,189 @@
+.stats{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+    margin-top:40px;
+}
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+    padding:0 40px;
+}
+
+.card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    transition:0.3s;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,0.08);
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+    0 15px 35px rgba(37,99,235,0.15);
+}
+
+.card h2{
+
+    color:#2563eb;
+
+    font-size:2rem;
+
+    margin-bottom:10px;
+}
+
+.charts{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(400px,1fr));
+
+    gap:25px;
+
+    padding:40px;
+}
+
+.chart-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,0.08);
+}
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fb;
+    color:#1e293b;
+}
+
+header{
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #3b82f6
+    );
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+    margin-bottom:40px;
+
+    box-shadow:
+    0 10px 30px rgba(37,99,235,0.2);
+}
+
+header h1{
+    margin:0;
+    font-size:2.5rem;
+}
+
+header p{
+    margin-top:10px;
+    opacity:0.9;
+}
+
+.table-section{
+
+    padding:0 40px 50px;
+}
+
+.table-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,0.08);
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+}
+
+thead{
+
+    background:#2563eb;
+
+    color:white;
+}
+
+th,
+td{
+
+    padding:15px;
+
+    text-align:left;
+}
+
+tbody tr{
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+tbody tr:hover{
+
+    background:#f8fafc;
+}
+
+.card,
+.chart-card,
+.table-card{
+
+    animation:fadeUp 0.7s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+    }
+}
